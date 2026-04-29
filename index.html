@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="YEBUDA - 涵蓋所有日常的當代服飾品牌。從特別時刻到日常單品，為您提供長久相伴的多元風格。">
+  <title>YEBUDA - Contemporary Fashion</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Announcement Bar -->
+  <div class="announcement-bar">
+    FREE SHIPPING ON ORDERS OVER NT$2,000 &nbsp;|&nbsp; SIZE EXCHANGE FREE
+  </div>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="header-top">
+      <a href="#">LOGIN</a>
+      <a href="#">JOIN</a>
+      <a href="#">CART (0)</a>
+      <a href="#">MYPAGE</a>
+    </div>
+    <div class="header-main">
+      <a href="index.html" class="logo">YEBU<span>DA</span></a>
+      <div class="header-icons">
+        <a href="#" aria-label="Search">
+          <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+          <span>SEARCH</span>
+        </a>
+        <a href="#" aria-label="Wishlist">
+          <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          <span>WISH</span>
+        </a>
+        <a href="#" aria-label="Cart">
+          <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+          <span>CART</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Navigation -->
+  <nav class="main-nav">
+    <ul class="nav-list">
+      <li class="nav-item highlight"><a href="#">NEW 10%</a></li>
+      <li class="nav-item"><a href="#">BEST</a></li>
+      <li class="nav-item">
+        <a href="#">OUTER</a>
+        <div class="nav-dropdown">
+          <a href="#">Jacket</a><a href="#">Coat</a><a href="#">Blazer</a><a href="#">Cardigan</a>
+        </div>
+      </li>
+      <li class="nav-item">
+        <a href="#">DRESS</a>
+        <div class="nav-dropdown">
+          <a href="#">Daily</a><a href="#">Office</a><a href="#">Long</a><a href="#">Midi</a><a href="#">Mini</a>
+        </div>
+      </li>
+      <li class="nav-item">
+        <a href="#">BLOUSE</a>
+        <div class="nav-dropdown">
+          <a href="#">Shirt</a><a href="#">Blouse</a><a href="#">Sleeveless</a>
+        </div>
+      </li>
+      <li class="nav-item">
+        <a href="#">KNIT/TEE</a>
+        <div class="nav-dropdown">
+          <a href="#">Knit</a><a href="#">T-Shirt</a><a href="#">Sleeveless</a>
+        </div>
+      </li>
+      <li class="nav-item">
+        <a href="#">PANTS</a>
+        <div class="nav-dropdown">
+          <a href="#">Denim</a><a href="#">Slacks</a><a href="#">Shorts</a>
+        </div>
+      </li>
+      <li class="nav-item"><a href="#">SKIRTS</a></li>
+      <li class="nav-item"><a href="#">ACC</a></li>
+      <li class="nav-item highlight"><a href="#">SALE</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Slider -->
+  <section class="hero-slider" id="heroSlider">
+    <div class="hero-slide active">
+      <img src="相片/LINE_ALBUM_2026.4.29_260429_2.jpg" alt="Collection Banner 1">
+      <div class="hero-overlay">
+        <div class="hero-content">
+          <h2>Summer Collection</h2>
+          <p>DISCOVER THE NEW ARRIVALS</p>
+        </div>
+      </div>
+    </div>
+    <div class="hero-slide">
+      <img src="相片/LINE_ALBUM_2026.4.29_260429_9.jpg" alt="Collection Banner 2">
+      <div class="hero-overlay">
+        <div class="hero-content">
+          <h2>Everyday Elegance</h2>
+          <p>EFFORTLESS STYLE FOR EVERY MOMENT</p>
+        </div>
+      </div>
+    </div>
+    <div class="hero-slide">
+      <img src="相片/LINE_ALBUM_2026.4.29_260429_6.jpg" alt="Collection Banner 3">
+      <div class="hero-overlay">
+        <div class="hero-content">
+          <h2>Resort Lookbook</h2>
+          <p>TRAVEL IN STYLE</p>
+        </div>
+      </div>
+    </div>
+    <button class="slider-arrow prev" aria-label="Previous slide">&#10094;</button>
+    <button class="slider-arrow next" aria-label="Next slide">&#10095;</button>
+    <div class="slider-dots">
+      <span class="slider-dot active" data-index="0"></span>
+      <span class="slider-dot" data-index="1"></span>
+      <span class="slider-dot" data-index="2"></span>
+    </div>
+  </section>
+
+  <!-- Category Bar -->
+  <div class="category-bar fade-in">
+    <div class="category-item"><div class="cat-icon">✦</div><span>OUTER</span></div>
+    <div class="category-item"><div class="cat-icon">♡</div><span>TOP</span></div>
+    <div class="category-item"><div class="cat-icon">◇</div><span>KNIT</span></div>
+    <div class="category-item"><div class="cat-icon">☆</div><span>TEE</span></div>
+    <div class="category-item"><div class="cat-icon">◆</div><span>DRESS</span></div>
+    <div class="category-item"><div class="cat-icon">▽</div><span>SLACKS</span></div>
+    <div class="category-item"><div class="cat-icon">□</div><span>PANTS</span></div>
+    <div class="category-item"><div class="cat-icon">○</div><span>DENIM</span></div>
+    <div class="category-item"><div class="cat-icon">△</div><span>SKIRT</span></div>
+  </div>
+
+  <!-- BEST SELLERS Section -->
+  <section class="fade-in">
+    <div class="section-title">
+      <h2>Best Sellers</h2>
+      <p>OUR MOST LOVED STYLES</p>
+      <div class="divider"></div>
+    </div>
+    <div class="product-grid">
+      <div class="product-card">
+        <div class="product-image">
+          <img src="相片/LINE_ALBUM_2026.4.29_260429_10.jpg" alt="Product">
+          <div class="product-badge"><span class="badge best">BEST</span></div>
+          <div class="product-actions">
+            <button class="action-btn" aria-label="Wishlist">♡</button>
+            <button class="action-btn" aria-label="Cart">+</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <p class="product-name">經典皮革短外套 Leather Crop Jacket</p>
+          <p class="product-desc">帥氣與優雅完美融合的經典單品</p>
+          <div class="product-price">
+            <span class="price-original">NT$3,280</span>
+            <span class="price-sale">NT$2,680</span>
+          </div>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-image">
+          <img src="相片/LINE_ALBUM_2026.4.29_260429_1.jpg" alt="Product">
+          <div class="product-badge"><span class="badge best">BEST</span></div>
+          <div class="product-actions">
+            <button class="action-btn" aria-label="Wishlist">♡</button>
+            <button class="action-btn" aria-label="Cart">+</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <p class="product-name">菱格紋針織背心 Argyle Knit Vest</p>
+          <p class="product-desc">秋冬必備的百搭層次單品</p>
+          <div class="product-price">
+            <span class="price-original">NT$1,980</span>
+            <span class="price-sale">NT$1,580</span>
+          </div>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-image">
+          <img src="相片/LINE_ALBUM_2026.4.29_260429_8.jpg" alt="Product">
+          <div class="product-badge"><span class="badge new">NEW</span></div>
+          <div class="product-actions">
+            <button class="action-btn" aria-label="Wishlist">♡</button>
+            <button class="action-btn" aria-label="Cart">+</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <p class="product-name">格紋長裙套裝 Plaid Maxi Skirt Set</p>
+          <p class="product-desc">優雅氣質的經典格紋搭配</p>
+          <div class="product-price">
+            <span class="price-sale">NT$2,480</span>
+          </div>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-image">
+          <img src="相片/LINE_ALBUM_2026.4.29_260429_5.jpg" alt="Product">
+          <div class="product-badge"><span class="badge best">BEST</span></div>
+          <div class="product-actions">
+            <button class="action-btn" aria-label="Wishlist">♡</button>
+            <button class="action-btn" aria-label="Cart">+</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <p class="product-name">條紋襯衫寬褲套裝 Stripe Shirt Set</p>
+          <p class="product-desc">機場穿搭首選的休閒時尚</p>
+          <div class="product-price">
+            <span class="price-original">NT$2,880</span>
+            <span class="price-sale">NT$2,280</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lookbook Section -->
+  <section class="lookbook-section fade-in">
+    <div class="lookbook-grid">
+      <div class="lookbook-item">
+        <img src="相片/LINE_ALBUM_2026.4.29_260429_15.jpg" alt="Lookbook">
+        <div class="lookbook-info">
+          <h3>Autumn Coat</h3>
+          <p>TIMELESS ELEGANCE FOR COOL DAYS</p>
+        </div>
+      </div>
+      <div class="lookbook-item">
+        <img src="相片/LINE_ALBUM_2026.4.29_260429_20.jpg" alt="Lookbook">
+        <div class="lookbook-info">
+          <h3>Evening Mood</h3>
+          <p>SOPHISTICATED & EFFORTLESS</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEW ARRIVALS Section -->
+  <section class="fade-in">
+    <div class="section-title">
+      <h2>New Arrivals</h2>
+      <p>FRESHLY CURATED FOR YOU</p>
+      <div class="divider"></div>
+    </div>
+    <div class="product-grid">
+      <div class="product-card">
+        <div class="product-image">
+          <img src="相片/LINE_ALBUM_2026.4.29_260429_3.jpg" alt="Product">
+          <div class="product-badge"><span class="badge new">NEW</span><span class="badge sale">-10%</span></div>
+          <div class="product-actions">
+            <button class="action-btn" aria-label="Wishlist">♡</button>
+            <button class="action-btn" aria-label="Cart">+</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <p class="product-name">休閒丹寧套裝 Casual Denim Look</p>
+          <p class="product-desc">日常百搭的清新丹寧穿搭</p>
+          <div class="product-price">
+            <span class="price-original">NT$2,680</span>
+            <span class="price-discount">NT$2,412</span>
+          </div>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-image">
+          <img src="相片/LINE_ALBUM_2026.4.29_260429_4.jpg" alt="Product">
+          <div class="product-badge"><span class="badge new">NEW</span></div>
+          <div class="product-actions">
+            <button class="action-btn" aria-label="Wishlist">♡</button>
+            <button class="action-btn" aria-label="Cart">+</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <p class="product-name">清新日系休閒穿搭 Daily Casual</p>
+          <p class="product-desc">舒適又時尚的日常風格</p>
+          <div class="product-price">
+            <span class="price-sale">NT$1,880</span>
+          </div>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-image">
+          <img src="相片/LINE_ALBUM_2026.4.29_260429_11.jpg" alt="Product">
+          <div class="product-badge"><span class="badge new">NEW</span><span class="badge sale">-10%</span></div>
+          <div class="product-actions">
+            <button class="action-btn" aria-label="Wishlist">♡</button>
+            <button class="action-btn" aria-label="Cart">+</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <p class="product-name">針織開衫外套 Knit Cardigan</p>
+          <p class="product-desc">柔軟親膚的百搭針織單品</p>
+          <div class="product-price">
+            <span class="price-original">NT$1,780</span>
+            <span class="price-discount">NT$1,602</span>
+          </div>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-image">
+          <img src="相片/LINE_ALBUM_2026.4.29_260429_12.jpg" alt="Product">
+          <div class="product-badge"><span class="badge new">NEW</span></div>
+          <div class="product-actions">
+            <button class="action-btn" aria-label="Wishlist">♡</button>
+            <button class="action-btn" aria-label="Cart">+</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <p class="product-name">優雅V領上衣 V-Neck Blouse</p>
+          <p class="product-desc">展現優雅氣質的必備單品</p>
+          <div class="product-price">
+            <span class="price-sale">NT$1,480</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Full Width Banner -->
+  <div class="full-banner fade-in">
+    <img src="相片/LINE_ALBUM_2026.4.29_260429_14.jpg" alt="Season Banner">
+    <div class="banner-overlay">
+      <div class="banner-text">
+        <h2>Resort Collection</h2>
+        <p>YOUR PERFECT VACATION WARDROBE</p>
+        <a href="#" class="btn-outline">SHOP NOW</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- MORE PRODUCTS -->
+  <section class="fade-in">
+    <div class="section-title">
+      <h2>Made Collection</h2>
+      <p>EXCLUSIVE IN-HOUSE DESIGNS</p>
+      <div class="divider"></div>
+    </div>
+    <div class="product-grid">
+      <div class="product-card">
+        <div class="product-image">
+          <img src="相片/LINE_ALBUM_2026.4.29_260429_13.jpg" alt="Product">
+          <div class="product-badge"><span class="badge best">MADE</span></div>
+          <div class="product-actions">
+            <button class="action-btn" aria-label="Wishlist">♡</button>
+            <button class="action-btn" aria-label="Cart">+</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <p class="product-name">手工訂製襯衫 Handmade Shirt</p>
+          <p class="product-desc">精緻手工打造的質感單品</p>
+          <div class="product-price">
+            <span class="price-sale">NT$2,980</span>
+          </div>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-image">
+          <img src="相片/LINE_ALBUM_2026.4.29_260429_16.jpg" alt="Product">
+          <div class="product-badge"><span class="badge best">MADE</span></div>
+          <div class="product-actions">
+            <button class="action-btn" aria-label="Wishlist">♡</button>
+            <button class="action-btn" aria-label="Cart">+</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <p class="product-name">經典百搭連身裙 Classic Dress</p>
+          <p class="product-desc">優雅線條凸顯完美身形</p>
+          <div class="product-price">
+            <span class="price-original">NT$3,480</span>
+            <span class="price-sale">NT$2,780</span>
+          </div>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-image">
+          <img src="相片/LINE_ALBUM_2026.4.29_260429_17.jpg" alt="Product">
+          <div class="product-badge"><span class="badge new">NEW</span></div>
+          <div class="product-actions">
+            <button class="action-btn" aria-label="Wishlist">♡</button>
+            <button class="action-btn" aria-label="Cart">+</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <p class="product-name">春日碎花裙 Spring Floral Skirt</p>
+          <p class="product-desc">清新碎花點綴美好春光</p>
+          <div class="product-price">
+            <span class="price-sale">NT$1,680</span>
+          </div>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-image">
+          <img src="相片/LINE_ALBUM_2026.4.29_260429_18.jpg" alt="Product">
+          <div class="product-badge"><span class="badge sale">-20%</span></div>
+          <div class="product-actions">
+            <button class="action-btn" aria-label="Wishlist">♡</button>
+            <button class="action-btn" aria-label="Cart">+</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <p class="product-name">知性西裝外套 Office Blazer</p>
+          <p class="product-desc">上班約會兩相宜的知性選擇</p>
+          <div class="product-price">
+            <span class="price-original">NT$3,280</span>
+            <span class="price-discount">NT$2,624</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Instagram Section -->
+  <section class="instagram-section fade-in">
+    <div class="section-title">
+      <h2>Instagram</h2>
+      <p>@YEBUDA22</p>
+      <div class="divider"></div>
+    </div>
+    <div class="instagram-grid">
+      <div class="instagram-item"><img src="相片/LINE_ALBUM_2026.4.29_260429_19.jpg" alt="Instagram"></div>
+      <div class="instagram-item"><img src="相片/LINE_ALBUM_2026.4.29_260429_21.jpg" alt="Instagram"></div>
+      <div class="instagram-item"><img src="相片/LINE_ALBUM_2026.4.29_260429_22.jpg" alt="Instagram"></div>
+      <div class="instagram-item"><img src="相片/LINE_ALBUM_2026.4.29_260429_23.jpg" alt="Instagram"></div>
+      <div class="instagram-item"><img src="相片/LINE_ALBUM_2026.4.29_260429_7.jpg" alt="Instagram"></div>
+      <div class="instagram-item"><img src="相片/LINE_ALBUM_2026.4.29_260429_3.jpg" alt="Instagram"></div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo">YEBU<span>DA</span></div>
+        <p>涵蓋所有日常的當代服飾品牌。<br>從特別時刻到日常單品，<br>為您提供長久相伴的多元風格。</p>
+        <div class="footer-social" style="margin-top:20px;">
+          <a href="#" aria-label="Instagram">IG</a>
+          <a href="#" aria-label="Facebook">FB</a>
+          <a href="#" aria-label="Line">LINE</a>
+        </div>
+      </div>
+      <div>
+        <h4>Shop</h4>
+        <ul>
+          <li><a href="#">New Arrivals</a></li>
+          <li><a href="#">Best Sellers</a></li>
+          <li><a href="#">Outer</a></li>
+          <li><a href="#">Dress</a></li>
+          <li><a href="#">Knit / Tee</a></li>
+          <li><a href="#">Sale</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Support</h4>
+        <ul>
+          <li><a href="#">Notice</a></li>
+          <li><a href="#">Q&A</a></li>
+          <li><a href="#">Size Guide</a></li>
+          <li><a href="#">Shipping Info</a></li>
+          <li><a href="#">Returns & Exchange</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Customer Center</h4>
+        <ul>
+          <li><a href="#">OPEN 11:00 – 17:00</a></li>
+          <li><a href="#">LUNCH 12:30 – 13:30</a></li>
+          <li><a href="#">WEEKEND OFF</a></li>
+          <li><a href="#" style="color:var(--accent);">Contact Us</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 YEBUDA. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Scroll to Top -->
+  <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">↑</button>
+
+  <script src="main.js"></script>
+</body>
+</html>
